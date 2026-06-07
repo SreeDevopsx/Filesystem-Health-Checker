@@ -1,0 +1,90 @@
+===== FILESYSTEM HEALTH REPORT =====
+
+Sun Jun  7 12:12:55 IST 2026
+
+DISK USAGE
+Filesystem      Size  Used Avail Use% Mounted on
+none            1.9G     0  1.9G   0% /usr/lib/modules/6.6.87.2-microsoft-standard-WSL2
+none            1.9G  4.0K  1.9G   1% /mnt/wsl
+drivers         452G  320G  132G  71% /usr/lib/wsl/drivers
+/dev/sdd       1007G   13G  944G   2% /
+none            1.9G  100K  1.9G   1% /mnt/wslg
+none            1.9G     0  1.9G   0% /usr/lib/wsl/lib
+rootfs          1.9G  2.7M  1.9G   1% /init
+none            1.9G  956K  1.9G   1% /run
+none            1.9G     0  1.9G   0% /run/lock
+none            1.9G     0  1.9G   0% /run/shm
+none            1.9G   76K  1.9G   1% /mnt/wslg/versions.txt
+none            1.9G   76K  1.9G   1% /mnt/wslg/doc
+C:\             452G  320G  132G  71% /mnt/c
+snapfuse         49M   49M     0 100% /snap/snapd/25935
+snapfuse         74M   74M     0 100% /snap/core22/2411
+snapfuse         50M   50M     0 100% /snap/snapd/26865
+snapfuse         74M   74M     0 100% /snap/core22/2292
+snapfuse        4.5M  4.5M     0 100% /snap/tree/54
+tmpfs           378M   48K  378M   1% /run/user/1000
+
+INODE USAGE
+Filesystem       Inodes   IUsed    IFree IUse% Mounted on
+none             483482       5   483477    1% /usr/lib/modules/6.6.87.2-microsoft-standard-WSL2
+none             483482       2   483480    1% /mnt/wsl
+drivers             999 -999001  1000000     - /usr/lib/wsl/drivers
+/dev/sdd       67108864  119337 66989527    1% /
+none             483482      33   483449    1% /mnt/wslg
+none             483482       7   483475    1% /usr/lib/wsl/lib
+rootfs           482222      12   482210    1% /init
+none             483482     657   482825    1% /run
+none             483482       2   483480    1% /run/lock
+none             483482       1   483481    1% /run/shm
+none             483482      52   483430    1% /mnt/wslg/versions.txt
+none             483482      52   483430    1% /mnt/wslg/doc
+C:\                 999 -999001  1000000     - /mnt/c
+snapfuse            617     617        0  100% /snap/snapd/25935
+snapfuse          14270   14270        0  100% /snap/core22/2411
+snapfuse            610     610        0  100% /snap/snapd/26865
+snapfuse          14270   14270        0  100% /snap/core22/2292
+snapfuse            627     627        0  100% /snap/tree/54
+tmpfs             96696      73    96623    1% /run/user/1000
+
+MOUNTS
+none on /usr/lib/modules/6.6.87.2-microsoft-standard-WSL2 type overlay (rw,nosuid,nodev,noatime,lowerdir=/modules,upperdir=/lib/modules/6.6.87.2-microsoft-standard-WSL2/rw/upper,workdir=/lib/modules/6.6.87.2-microsoft-standard-WSL2/rw/work,uuid=on)
+none on /mnt/wsl type tmpfs (rw,relatime)
+drivers on /usr/lib/wsl/drivers type 9p (ro,nosuid,nodev,noatime,aname=drivers;fmask=222;dmask=222,cache=5,access=client,msize=65536,trans=fd,rfd=8,wfd=8)
+/dev/sdd on / type ext4 (rw,relatime,discard,errors=remount-ro,data=ordered)
+none on /mnt/wslg type tmpfs (rw,relatime)
+/dev/sdd on /mnt/wslg/distro type ext4 (ro,relatime,discard,errors=remount-ro,data=ordered)
+none on /usr/lib/wsl/lib type overlay (rw,nosuid,nodev,noatime,lowerdir=/gpu_lib_packaged:/gpu_lib_inbox,upperdir=/gpu_lib/rw/upper,workdir=/gpu_lib/rw/work,uuid=on)
+rootfs on /init type rootfs (ro,size=1928888k,nr_inodes=482222)
+none on /dev type devtmpfs (rw,nosuid,relatime,size=1928888k,nr_inodes=482222,mode=755)
+sysfs on /sys type sysfs (rw,nosuid,nodev,noexec,noatime)
+proc on /proc type proc (rw,nosuid,nodev,noexec,noatime)
+devpts on /dev/pts type devpts (rw,nosuid,noexec,noatime,gid=5,mode=620,ptmxmode=000)
+none on /run type tmpfs (rw,nosuid,nodev,mode=755)
+none on /run/lock type tmpfs (rw,nosuid,nodev,noexec,noatime)
+none on /run/shm type tmpfs (rw,nosuid,nodev,noatime)
+none on /dev/shm type tmpfs (rw,nosuid,nodev,noatime)
+none on /run/user type tmpfs (rw,nosuid,nodev,noexec,noatime,mode=755)
+binfmt_misc on /proc/sys/fs/binfmt_misc type binfmt_misc (rw,relatime)
+cgroup2 on /sys/fs/cgroup type cgroup2 (rw,nosuid,nodev,noexec,relatime,nsdelegate)
+none on /mnt/wslg/versions.txt type overlay (rw,relatime,lowerdir=/systemvhd,upperdir=/system/rw/upper,workdir=/system/rw/work,uuid=on)
+none on /mnt/wslg/doc type overlay (rw,relatime,lowerdir=/systemvhd,upperdir=/system/rw/upper,workdir=/system/rw/work,uuid=on)
+none on /tmp/.X11-unix type tmpfs (ro,relatime)
+C:\ on /mnt/c type 9p (rw,noatime,aname=drvfs;path=C:\;uid=1000;gid=1000;symlinkroot=/mnt/,cache=5,access=client,msize=65536,trans=fd,rfd=6,wfd=6)
+none on /run/user type tmpfs (rw,relatime)
+hugetlbfs on /dev/hugepages type hugetlbfs (rw,nosuid,nodev,relatime,pagesize=2M)
+mqueue on /dev/mqueue type mqueue (rw,nosuid,nodev,noexec,relatime)
+debugfs on /sys/kernel/debug type debugfs (rw,nosuid,nodev,noexec,relatime)
+tracefs on /sys/kernel/tracing type tracefs (rw,nosuid,nodev,noexec,relatime)
+fusectl on /sys/fs/fuse/connections type fusectl (rw,nosuid,nodev,noexec,relatime)
+configfs on /sys/kernel/config type configfs (rw,nosuid,nodev,noexec,relatime)
+/dev/sdd on /snap type ext4 (rw,relatime,discard,errors=remount-ro,data=ordered)
+snapfuse on /snap/snapd/25935 type fuse.snapfuse (ro,nodev,relatime,user_id=0,group_id=0,allow_other)
+snapfuse on /snap/core22/2411 type fuse.snapfuse (ro,nodev,relatime,user_id=0,group_id=0,allow_other)
+snapfuse on /snap/snapd/26865 type fuse.snapfuse (ro,nodev,relatime,user_id=0,group_id=0,allow_other)
+snapfuse on /snap/core22/2292 type fuse.snapfuse (ro,nodev,relatime,user_id=0,group_id=0,allow_other)
+snapfuse on /snap/tree/54 type fuse.snapfuse (ro,nodev,relatime,user_id=0,group_id=0,allow_other)
+/dev/sdd on /var/lib/docker type ext4 (rw,relatime,discard,errors=remount-ro,data=ordered)
+tmpfs on /run/user/1000 type tmpfs (rw,nosuid,nodev,relatime,size=386784k,nr_inodes=96696,mode=700,uid=1000,gid=1000)
+tmpfs on /mnt/wslg/run/user/1000 type tmpfs (rw,nosuid,nodev,relatime,size=386784k,nr_inodes=96696,mode=700,uid=1000,gid=1000)
+
+LARGEST DIRECTORIES
